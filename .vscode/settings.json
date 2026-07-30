@@ -1,0 +1,13 @@
+{
+    "java.jdt.ls.java.home": "/home/kitasaitamablues/jdk/jdk-17.0.0.1/",
+    "java.import.gradle.java.home": "/home/kitasaitamablues/jdk/jdk-17.0.0.1/",
+    "terminal.integrated.env.linux": {
+        "JAVA_HOME": "/home/kitasaitamablues/jdk/jdk-17.0.0.1",
+        "PATH": "/home/kitasaitamablues/jdk/jdk-17.0.0.1/bin:${env:PATH}"
+    },
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "dart.env": {
+      "JAVA_HOME": "/home/kitasaitamablues/jdk/jdk-17.0.0.1",
+    },
+    "java.compile.nullAnalysis.mode": "automatic"
+}
